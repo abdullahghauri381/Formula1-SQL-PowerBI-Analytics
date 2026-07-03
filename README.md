@@ -43,7 +43,7 @@ Seasons
 
 📊 Dashboard Pages
 
-Executive Dashboard
+1-Executive Dashboard
 
 Provides an overall performance overview including:
 
@@ -73,7 +73,12 @@ Driver Nationality Distribution
 
 Driver Points Trend
 
-Driver Analytics
+
+
+
+
+
+2-Driver Analytics
 
 Provides detailed driver performance analysis including:
 
